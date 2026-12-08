@@ -1,0 +1,8 @@
+{
+  "RabbitMQConfigration": {
+    "Server": "localhost",
+    "UserName": "guest",
+    "Password": "guest",
+    "QueueName": "first-queue"
+  }
+}

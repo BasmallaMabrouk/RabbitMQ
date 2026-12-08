@@ -25,7 +25,7 @@ namespace Producer.Services
             await using var channel =
                 await connection.CreateChannelAsync();
             await channel.QueueDeclareAsync(queue: _rabbitMQConfigration.QueueName,
-                                 durable: false,
+                                 durable: true,
                                  exclusive: false,
                                  autoDelete: false,
                                  arguments: null);
